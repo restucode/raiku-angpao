@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Raiku x Chinese New Year 2026 – Open your lucky Angpao and reveal a surprise fortune inside!">
+    <title>Raiku Angpao - Gong Xi Fa Cai 2026 🧧</title>
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="lantern lantern-left">
+        <div class="lantern-string"></div>
+        <div class="lantern-body">
+            <div class="lantern-glow"></div>
+            <span>福</span>
+        </div>
+        <div class="lantern-tassel"></div>
+    </div>
+    <div class="lantern lantern-right">
+        <div class="lantern-string"></div>
+        <div class="lantern-body">
+            <div class="lantern-glow"></div>
+            <span>运</span>
+        </div>
+        <div class="lantern-tassel"></div>
+    </div>
+
+    <main class="container">
+        <div class="raiku-brand">
+            <img src="assets/raiku-logo.png" alt="Raiku Logo" class="raiku-logo">
+            <span class="raiku-name">RAIKU</span>
+        </div>
+
+        <div class="header-section">
+            <p class="year-badge">🐴 Year of the Horse 2026</p>
+            <h1 class="title">
+                <span class="title-char">恭</span>
+                <span class="title-char">喜</span>
+                <span class="title-char">发</span>
+                <span class="title-char">财</span>
+            </h1>
+            <h2 class="subtitle-en">Gong Xi Fa Cai</h2>
+            <p class="subtitle">Tap the Angpao to reveal your fortune!</p>
+        </div>
+
+        <div class="envelope-wrapper" id="envelopeWrapper">
+            <div class="sparkle sparkle-1">✦</div>
+            <div class="sparkle sparkle-2">✧</div>
+            <div class="sparkle sparkle-3">✦</div>
+            <div class="sparkle sparkle-4">✧</div>
+            <div class="sparkle sparkle-5">⭐</div>
+            <div class="sparkle sparkle-6">✦</div>
+
+            <div class="envelope" id="envelope">
+                <div class="envelope-body">
+                    <div class="flap"></div>
+                    <div class="envelope-front">
+                        <div class="ornament-circle">
+                            <span class="fortune-char">福</span>
+                        </div>
+                        <div class="ornament-border"></div>
+                        <div class="horse-icon">🐴</div>
+                    </div>
+                </div>
+                <div class="letter" id="letter">
+                    <div class="letter-inner">
+                        <div class="letter-decoration top-dec"></div>
+                        <div class="letter-content">
+                            <div class="reward-text" id="rewardText">???</div>
+                            <img id="rewardImage" src="" alt="Reward Image" class="hidden">
+                        </div>
+                        <div class="letter-decoration bottom-dec"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="shadow"></div>
+        </div>
+
+        <button id="resetBtn" class="reset-btn">
+            <span class="btn-icon">🧧</span>
+            <span class="btn-text">Open Another?</span>
+        </button>
+
+        <div class="action-buttons" id="actionButtons">
+            <button id="downloadBtn" class="action-btn download-btn">
+                <span class="action-icon">📥</span>
+                <span>Save Image</span>
+            </button>
+            <button id="shareBtn" class="action-btn share-btn">
+                <span class="action-icon">𝕏</span>
+                <span>Share to X</span>
+            </button>
+        </div>
+        <div class="footer-section">
+            <p class="footer-text">Wishing you prosperity and happiness! 🎊</p>
+            <div class="footer-brand">
+                <span class="footer-powered">Powered by</span>
+                <img src="assets/raiku-logo.png" alt="Raiku" class="footer-logo">
+                <span class="footer-raiku">RAIKU</span>
+            </div>
+        </div>
+    </main>
+
+    <div id="confettiContainer"></div>
+
+    <div class="overlay hidden" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
